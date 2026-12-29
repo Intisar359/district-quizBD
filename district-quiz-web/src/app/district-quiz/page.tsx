@@ -117,6 +117,15 @@ export default function HomePage() {
           <LeaderboardTable rows={topThree} />
         )}
       </section>
+
+
+      <footer className="mt-12 py-6 text-center text-sm text-gray-500">
+  Created by Intisar
+</footer>
     </div>
+
+    
   );
+
+  
 }
